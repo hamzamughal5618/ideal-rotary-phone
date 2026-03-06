@@ -1,0 +1,77 @@
+/* CSS GLOBAL RESET */
+
+* {
+    object-fit: contain;
+}
+
+/* BODY SECTION */
+
+body {
+    background-color: black;
+}
+
+/* NAVIGATION BAR SETTINGS */
+
+#navbar {
+    background: linear-gradient(to right, transparent, red, transparent);
+    text-align: center;
+    border-radius: 50px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#navbar ul {
+    list-style: none;
+    display: flex;
+    padding: 10px 13px;
+}
+
+#navbar ul li {
+    margin: 13px 30px;
+}
+
+#navbar ul li:hover {
+    transform: scale(1.1);
+    transition: all 0.2s ease-in-out;
+}
+
+#navbar ul li:active {
+    transform: scale(1.1);
+    transition: all 0.2s ease-in-out;
+}
+
+#navbar ul li a {
+    color: black;
+    text-decoration: none;
+    font-family: 'Capriola', 'sans-serif';
+    background-color: white;
+    padding: 7px;
+    border-radius: 20px;
+}
+
+#navbar ul li a:hover {
+    background-color: black;
+    color: white;
+    transition: all 0.5s ease-in-out;
+}
+
+#navbar ul li a:active {
+    background-color: black;
+    color: white;
+}
+
+/* BACKGROUND IMAGE */
+
+.bg::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: url('bgggg.png') no-repeat center center/cover;
+    opacity: 30%;
+    z-index: -2;
+}
